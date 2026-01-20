@@ -13,7 +13,6 @@ export default function App() {
   const [phone, setPhone] = useState('');
   const [showCursor, setShowCursor] = useState(true);
 
-  // CON TRỎ NHẤP NHÁY
   useEffect(() => {
     const interval = setInterval(() => {
       setShowCursor(prev => !prev);
@@ -49,10 +48,9 @@ export default function App() {
 
         <Text style={styles.label}>Nhập số điện thoại</Text>
         <Text style={styles.desc}>
-          Dùng số điện thoại để đăng nhập hoặc đăng ký tài khoản tại OneHousing Pro
+          Dùng số điện thoại để đăng nhập hoặc đăng ký tài khoản
         </Text>
 
-        {/* INPUT + CON TRỎ */}
         <View style={styles.inputBox}>
           <Text style={styles.inputText}>
             {phone}
